@@ -371,7 +371,7 @@ function openLetter(){
   if(!sheet.style.backgroundImage){ sheet.style.backgroundImage = `url(${paper()})`; sheet.style.clipPath = deckle(); }
   const o = $('#letter'); o.hidden = false; o.className = ''; $('#seal i').textContent = D.penerima[0];
   $('#seal').onclick = () => { o.className = 'open'; chime(); };
-  $('#to').textContent = `Dear ${D.penerima},`; $('#body').textContent = D.surat; $('#from').textContent = D.pengirim;
+  $('#to').textContent = `Happy New Year, ${D.penerima},`; $('#body').textContent = D.surat; $('#from').textContent = D.pengirim;
   $('#close').onclick = () => { o.hidden = true; panel('The sky is yours', 'Tap anywhere above to set off fireworks.', 'Read the letter again', openLetter); };
 }
 
